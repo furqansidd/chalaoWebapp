@@ -20,6 +20,8 @@ except ImportError:
 
 import pickle
 
+import utils.transport
+import utils.session
 MODELS_DIR = os.path.join(os.path.dirname(__file__), "models")
 risk_model_path = os.path.join(MODELS_DIR, "risk_model.pkl")
 pricing_model_path = os.path.join(MODELS_DIR, "pricing_model.pkl")
